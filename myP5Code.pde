@@ -12,8 +12,9 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
-
+  rect(100,200,200,100); //face
   
+  rect(80,100,240,60); //hat brim
 
 }
 
