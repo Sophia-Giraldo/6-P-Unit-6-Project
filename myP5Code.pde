@@ -12,9 +12,23 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
-  rect(100,200,200,100); //face
+  rect(100,270,200,100); //face
   
-  rect(80,100,240,60); //hat brim
+  rect(80,210,240,60); //hat brim
+
+  ellipse(145,290,90,40); //L eye
+  ellipse(260,290,90,40); //R eye
+
+  ellipse(155,285,40,30); //L pupil
+  ellipse(250,285,40,30); //R pupil
+
+  ellipse(200,320,40,25); //nose
+  ellipse(195,318,15,10); //nose highlight
+
+  arc(200,335,100,20,radians(0),radians(180)); //top lip
+  arc(200,345,80,50,radians(0),radians(180)); //bottom lip
+
+
 
 }
 
