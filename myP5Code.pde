@@ -13,9 +13,11 @@ void draw(){
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
 stroke(62, 58, 98);
+strokeWeight(4);
+
 
   fill(237,230,195);
-  rect(100,270,200,100); //face
+  rect(100,270,200,100,10); //face
   
   fill(255, 110, 0);
   rect(80,210,240,60,10); //hat brim
@@ -31,7 +33,7 @@ stroke(62, 58, 98);
 
   ellipse(200,320,40,25); //nose
   fill();
-  ellipse(195,318,15,10); //nose highlight
+  ellipse(190,317,15,15); //nose highlight
 
   fill(237,230,195);
   arc(200,335,100,20,radians(0),radians(180)); //top lip
